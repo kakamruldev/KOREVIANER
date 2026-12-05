@@ -1,0 +1,32 @@
+{
+  "name": "korevianer",
+  "version": "1.0.0",
+  "description": "> A multi-tenant financial operations platform for businesses to manage customers, vendors, invoices, expenses, payments, subscriptions, refunds, accounting records, and financial reporting.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kakamruldev/Grocery-Delivery-App-with-Live-Order-Tracking/issues"
+  },
+  "homepage": "https://github.com/kakamruldev/Grocery-Delivery-App-with-Live-Order-Tracking#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
