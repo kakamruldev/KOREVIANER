@@ -40,4 +40,24 @@ const authRegisterGet = async (req: Request, res: Response) => {
   }
 };
 
-export const authController = { authRegister, authRegisterGet };
+const authLogin = async (req: Request, res: Response) => {
+    try {
+        const result = await authService.authLoginUserIntoDB(req.body)
+    sendResponse(res,{
+        statusCode:200,
+        success:true,
+        message:"login successfully!",
+        data:result
+    })
+    } catch (error:any) {
+        sendResponse(res,{
+            statusCode:500,
+            success:false,
+            message:"Invalid!",
+            error:error.message
+        })
+        
+    }
+}
+
+export const authController = { authRegister, authRegisterGet,authLogin };

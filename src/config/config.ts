@@ -7,7 +7,7 @@ dotenv.config({
 const config = {
   port: process.env.PORT as string,
   DATABASE_URL_POOLED:process.env.DATABASE_URL_POOLED as string,
-  
+  JWT_SECRET_TOKEN : process.env.JWT_SECRET_KEY as string,
 };
 
 
