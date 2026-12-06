@@ -4,3 +4,9 @@ export interface IRegister {
   password: string;
   organization_name?: string | null;
 }
+
+export interface IUser{
+    name:string,
+    email:string,
+    password:string
+}
